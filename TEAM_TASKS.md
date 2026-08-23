@@ -1,4 +1,4 @@
-# Team 1 — Part A Task Handoff
+# Team 1  Part A Task Handoff
 
 Repo currently has: shared skeleton, font link, box-sizing reset, and Mphatso's
 feature row (already committed). Two parts are still open.
@@ -32,7 +32,8 @@ colours, Doreen's commit sets those.
 
 ---
 
-## Doreen Abel — palette, contrast, cascade override
+## Doreen Abel 
+ palette, contrast, cascade override
 
 Verified palette (contrast already checked, don't need to redo the maths):
 - Background: `#FFFFFF`
