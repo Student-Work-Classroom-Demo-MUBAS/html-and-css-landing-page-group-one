@@ -52,10 +52,54 @@ h3 {
   outline: 2px solid var(--outline-color);
   outline-offset: 2px;
 }
-.brand { color: #111111; font-weight: 700; text-decoration: none; font-size: 1.25rem; }
-.nav-links { list-style: none; display: flex; gap: 1.5rem; margin: 0; padding: 0; }
-.nav-links a { color: #6B6B6B; text-decoration: none; }
-.nav-links a:hover, .nav-links a:focus { color: #7a9b1f; }
+/* RESPONSIVE NAVIGATION — Patrick Boma */
+
+.site-nav {
+  width: 100%;
+  border-bottom: 1px solid #ddd;
+  background-color: #ffffff;
+}
+
+.nav-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1rem 1.5rem;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;  
+  gap: 0.75rem;      
+}
+
+.brand {
+  color: #111111;
+  font-weight: 700;
+  text-decoration: none;
+  font-size: 1.25rem;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;        
+  justify-content: center;  
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: #6B6B6B;
+  text-decoration: none;
+}
+
+.nav-links a:hover,
+.nav-links a:focus {
+  color: #7a9b1f;
+}
+
+
 
 .hero { max-width: 700px; margin: 0 auto; padding: 4rem 1.5rem 3rem; text-align: center; }
 .hero h1 { font-size: 2.5rem; margin-bottom: 1rem; }
@@ -111,6 +155,18 @@ section h2 {
 /* OUR ASSIGNED BREAKING POINT */
 
 @media (max-width: 600px) {
+  .nav-inner {
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 0.75rem;
+    align-items: center;
+  }
+
   .feature-row {
     flex-direction: column;
   }
