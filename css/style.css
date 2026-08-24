@@ -1,11 +1,12 @@
 /*Doreen Abel: colour palette, WCAG AA contrast pass,and the documented cascade override go here */
-
 :root {
   --color-bg: #FFFFFF;
   --color-text: #111111;
   --color-text-muted: #6B6B6B;
   --color-accent: #B0D136;
   --color-button-text: #111111;
+  --outline-color: #111111;
+  --btn-background-color: #97B02B;
 }
 
 body {
@@ -39,6 +40,15 @@ h3 {
 .feature-box h3 {
   color: var(--color-text);
 }
+
+/*Doreen Providence Abel: Hover/focus state for teh accent button- for teh clean version*/
+.btn:hover,
+.btn:focus {
+  background-color: var(--btn-background-color);
+  outline: 2px solid var(--outline-color);
+  outline-offset: 2px;
+}
+
 
 /*Patrick Boma: nav + hero styles */
 
