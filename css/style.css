@@ -1,15 +1,44 @@
+/*Doreen Abel: colour palette, WCAG AA contrast pass,and the documented cascade override go here */
 
-* {
-  box-sizing: border-box;
+:root {
+  --color-bg: #FFFFFF;
+  --color-text: #111111;
+  --color-text-muted: #6B6B6B;
+  --color-accent: #B0D136;
+  --color-button-text: #111111;
 }
 
 body {
   margin: 0;
   font-family: 'Merriweather', serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
 }
 
-/*Doreen Abel: colour palette, WCAG AA contrast pass,and the documented cascade override go here */
+.feature-box p,
+.site-footer p {
+  color: var(--color-text-muted);
+}
 
+.btn {
+  background-color: var(--color-accent);
+  color: var(--color-button-text);
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  font-weight: 700;
+  text-decoration: none;
+  display: inline-block;
+}
+
+h2,
+h3 {
+  color: var(--color-text);
+}
+
+.feature-box h3 {
+  color: var(--color-text);
+}
 
 /*Patrick Boma: nav + hero styles */
 
@@ -17,6 +46,10 @@ body {
 
 
 /* FEATURE ROW — Mphatso Kenani*/
+
+* {
+  box-sizing: border-box;
+}
 
 section {
   max-width: 1100px;
@@ -62,7 +95,7 @@ section h2 {
   text-align: center;
   padding: 2rem 1.5rem;
 }
- 
+
 /* OUR ASSIGNED BREAKING POINT */
 
 @media (max-width: 600px) {
