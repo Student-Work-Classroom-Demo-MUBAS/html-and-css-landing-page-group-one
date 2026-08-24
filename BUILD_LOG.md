@@ -1,0 +1,2 @@
+Date: 24th Aug 2026, 4:00am Doreen Providence Abel
+Added the .btn class to style.css as part of the pallette/contrast task, using #B0D136 background with #111111 text to meet WCAG AA. No button element exists in HTM yet since Patrick's nav.hero section is still a placeholder. messaged him to use class="btn" on his CTA once he builds it so the accent styling connect properly.
